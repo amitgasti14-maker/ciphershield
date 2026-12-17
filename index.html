@@ -4,49 +4,152 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d18">
+
   <title>CipherShield | Private Message Encryption</title>
+
+  <!-- CSS -->
   <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
+
   <nav class="navbar">
-    <a class="brand" href="/"><span class="brand-mark">⬡</span> CipherShield</a>
-    <span class="secure"><i></i> PRIVACY MODE</span>
+    <a class="brand" href="./">
+      <span class="brand-mark">⬡</span>
+      CipherShield
+    </a>
+
+    <span class="secure">
+      <i></i> PRIVACY MODE
+    </span>
   </nav>
 
   <main class="page">
+
     <header class="hero">
       <p class="eyebrow">PRIVATE BY DESIGN · AES-256-GCM</p>
-      <h1>Your words.<br><span>Your control.</span></h1>
-      <p class="intro">Encrypt a message before sharing it. Only someone with the correct password can decrypt it.</p>
+
+      <h1>
+        Your words.<br>
+        <span>Your control.</span>
+      </h1>
+
+      <p class="intro">
+        Encrypt a message before sharing it.
+        Only someone with the correct password can decrypt it.
+      </p>
     </header>
 
     <section class="panel">
+
       <div class="panel-top">
-        <div><p class="mini-label">MESSAGE WORKSPACE</p><h2>Secure message console</h2></div>
+        <div>
+          <p class="mini-label">MESSAGE WORKSPACE</p>
+          <h2>Secure message console</h2>
+        </div>
+
         <span class="badge">● READY</span>
       </div>
 
-      <label for="message">MESSAGE / ENCRYPTED DATA</label>
-      <textarea id="message" rows="6" placeholder="Type your message here, or paste CipherShield encrypted data to decrypt..."></textarea>
+      <label for="message">
+        MESSAGE / ENCRYPTED DATA
+      </label>
 
-      <label for="password">PASSWORD <span class="hint">At least 8 characters</span></label>
+      <textarea
+        id="message"
+        rows="6"
+        placeholder="Type your message here, or paste CipherShield encrypted data to decrypt..."
+      ></textarea>
+
+      <label for="password">
+        PASSWORD
+        <span class="hint">At least 8 characters</span>
+      </label>
+
       <div class="password-wrap">
-        <input id="password" type="password" placeholder="Enter your secret password" autocomplete="new-password">
-        <button id="togglePassword" class="show-btn" type="button">SHOW</button>
+
+        <input
+          id="password"
+          type="password"
+          placeholder="Enter your secret password"
+          autocomplete="new-password"
+        >
+
+        <button
+          id="togglePassword"
+          class="show-btn"
+          type="button"
+        >
+          SHOW
+        </button>
+
       </div>
 
       <div class="actions">
-        <button id="encryptBtn" class="btn primary" type="button"><span>↗</span> Encrypt message</button>
-        <button id="decryptBtn" class="btn secondary" type="button"><span>↙</span> Decrypt message</button>
+
+        <button
+          id="encryptBtn"
+          class="btn primary"
+          type="button"
+        >
+          <span>↗</span> Encrypt message
+        </button>
+
+        <button
+          id="decryptBtn"
+          class="btn secondary"
+          type="button"
+        >
+          <span>↙</span> Decrypt message
+        </button>
+
       </div>
 
-      <div class="output-head"><label for="result">OUTPUT</label><button id="copyBtn" class="copy-btn" type="button">COPY OUTPUT</button></div>
-      <textarea id="result" rows="7" readonly placeholder="Your result will appear here..."></textarea>
-      <p id="status" class="status" role="status" aria-live="polite"></p>
-      <p class="note">Your password is used to derive an encryption key and is not stored by this application. Keep your password safe; encrypted data cannot be recovered without it.</p>
+      <div class="output-head">
+
+        <label for="result">OUTPUT</label>
+
+        <button
+          id="copyBtn"
+          class="copy-btn"
+          type="button"
+        >
+          COPY OUTPUT
+        </button>
+
+      </div>
+
+      <textarea
+        id="result"
+        rows="7"
+        readonly
+        placeholder="Your result will appear here..."
+      ></textarea>
+
+      <p
+        id="status"
+        class="status"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+      <p class="note">
+        Your password is used to derive an encryption key and is not
+        stored by this application. Keep your password safe;
+        encrypted data cannot be recovered without it.
+      </p>
+
     </section>
-    <footer><span>© 2026 CipherShield</span><span>Built for private communication</span></footer>
+
+    <footer>
+      <span>© 2026 CipherShield</span>
+      <span>Built for private communication</span>
+    </footer>
+
   </main>
-  <script src="/script.js"></script>
+
+  <!-- JavaScript -->
+  <script src="./script.js"></script>
+
 </body>
 </html>
